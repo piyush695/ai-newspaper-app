@@ -223,7 +223,7 @@ st.markdown("""
 # ----------------------------------------------------
 # Newspaper Header
 # ----------------------------------------------------
-st.markdown('<div class="newspaper-title">HOLA PRIME DAILY TIMES</div>', unsafe_allow_html=True)
+st.markdown('<div class="newspaper-title">Hola Prime - Daily News ( AI Agent)</div>', unsafe_allow_html=True)
 st.markdown(
     f'<div class="newspaper-date">{datetime.now().strftime("%A, %d %B %Y")}</div>',
     unsafe_allow_html=True,
