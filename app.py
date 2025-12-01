@@ -1,6 +1,9 @@
 import streamlit as st
 from pymongo import MongoClient
 from datetime import datetime
+import os
+client = MongoClient(os.getenv("MONGO_URI"))
+
 
 # ----------------------------------------------------
 # MongoDB Connection
